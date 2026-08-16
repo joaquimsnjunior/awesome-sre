@@ -344,6 +344,7 @@ Por favor, leia as [diretrizes de contribuição](CONTRIBUTING.md) antes de envi
 - [Production Readiness Review](https://sre.google/sre-book/evolving-sre-engagement-model/) - Modelo do Google
 - [Production Checklist](https://srcco.de/posts/web-service-on-kubernetes-production-checklist-2019.html) - Checklist para K8s
 - [Production Readiness Spectrum](https://dastergon.gr/posts/2020/09/the-production-readiness-spectrum/)
+- [Production Readiness Checklist](https://github.com/MarinJursic/production-readiness-checklist) - Checklist open source e agnóstico de tecnologia para revisões de produção
 
 ### Artigos
 - [Fail at Scale](https://queue.acm.org/detail.cfm?id=2839461) - Ben Maurer
