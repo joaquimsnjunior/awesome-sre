@@ -696,6 +696,7 @@ Por favor, leia as [diretrizes de contribuição](CONTRIBUTING.md) antes de envi
 - [YAML Lint](http://www.yamllint.com/) - Validador YAML
 
 ---
+- [JSONFormat.pro](https://jsonformat.pro/) - Valida e formata JSON no navegador sem arredondar IDs longos nem descartar chaves repetidas
 
 ## 📊 Tabelas de Referência
 
